@@ -10,6 +10,8 @@ for each new exercise. Keep the exercise focused on writing tests.
 - `problems-template/` contains the `main/` and `tests/` folder layout.
 - `problems/NN-short-name/` contains a `README.md`, the completed implementation
   in `main/`, and an XCTest starter in `tests/`.
+- Native macOS UI challenges include an Xcode project with an app and an
+  XCUITest target. Run them using the challenge README's Xcode instructions.
 
 ## Adding a challenge
 
@@ -44,7 +46,5 @@ Show requested solutions and suggested test code inline in chat by default.
 | 01 Retry a profile load | Async XCTest, retry behavior, and a scripted stub |
 | 02 Calculate shipping fees | Boundary values, exact return values, and typed errors |
 | 03 Reserve theater seats | Multiple active bookings, all-or-nothing reservations, validation order, and reservation ID reuse |
-
-The next new exercise is Problem 04. For a similar step up in difficulty,
-consider a small parser with actionable errors or a stateful component that
-accepts explicit timestamps.
+| 04 Rate-limit requests | Sliding-window boundaries, retry timing, per-client state, and out-of-order timestamps |
+| 05 Test a macOS checklist | XCUITest, accessibility identifiers, and assertions about visible state |

@@ -46,6 +46,19 @@
                ReferencedContainer = "container:">
             </BuildableReference>
          </BuildActionEntry>
+         <BuildActionEntry
+            buildForTesting = "YES"
+            buildForRunning = "YES"
+            buildForProfiling = "YES"
+            buildForArchiving = "YES"
+            buildForAnalyzing = "YES">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "SlidingWindowRateLimiter"
+               BuildableName = "SlidingWindowRateLimiter"
+               ReferencedContainer = "container:">
+            </BuildableReference>
+         </BuildActionEntry>
       </BuildActionEntries>
    </BuildAction>
    <TestAction
@@ -70,6 +83,15 @@
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "SeatReservationBookTests"
                BuildableName = "SeatReservationBookTests"
+               ReferencedContainer = "container:">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "ShippingFeeCalculatorTests"
+               BuildableName = "ShippingFeeCalculatorTests"
                ReferencedContainer = "container:">
             </BuildableReference>
          </TestableReference>

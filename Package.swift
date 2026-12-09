@@ -31,5 +31,14 @@ let package = Package(
             dependencies: ["SeatReservationBook"],
             path: "problems/03-seat-reservation-book/tests"
         ),
+        .target(
+            name: "SlidingWindowRateLimiter",
+            path: "problems/04-sliding-window-rate-limiter/main"
+        ),
+        .testTarget(
+            name: "SlidingWindowRateLimiterTests",
+            dependencies: ["SlidingWindowRateLimiter"],
+            path: "problems/04-sliding-window-rate-limiter/tests"
+        ),
     ]
 )
