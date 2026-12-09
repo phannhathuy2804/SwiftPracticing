@@ -2,3 +2,10 @@
 /.build/
 /build/
 /DerivedData/
+
+# Xcode user settings
+xcuserdata/
+*.xcuserstate
+
+# macOS Finder metadata
+.DS_Store
