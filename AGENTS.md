@@ -48,3 +48,4 @@ Show requested solutions and suggested test code inline in chat by default.
 | 03 Reserve theater seats | Multiple active bookings, all-or-nothing reservations, validation order, and reservation ID reuse |
 | 04 Rate-limit requests | Sliding-window boundaries, retry timing, per-client state, and out-of-order timestamps |
 | 05 Test a macOS checklist | XCUITest, accessibility identifiers, and assertions about visible state |
+| 06 Test a macOS device catalog | XCUITest, search results, and selection across filtering |
